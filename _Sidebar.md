@@ -40,7 +40,7 @@
 
 | Prefijo | Significado |
 |---------|-------------|
-| `USxxx` | Historia de usuario |
+| `HU-XX` | Historia de usuario (issue) |
 | `OBJ-xx` | Objetivo |
 | `RT-xx` | Restricción |
 | `RNF-xxx` | Requisito no funcional |
