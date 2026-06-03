@@ -2,8 +2,6 @@
 
 **[Home](Home)**
 
----
-
 **[00. Introducción](00.-Introducci%C3%B3n)**
 - [0.1 Propósito](00.-Introducci%C3%B3n#01-propósito)
 - [0.2 Convenciones](00.-Introducci%C3%B3n#02-convenciones)
@@ -36,12 +34,10 @@
 - [3.6 Escenarios de calidad (EC)](03.-Requisitos-no-Funcionales#36-escenarios-de-calidad-ec)
 - [3.7 Nota sobre concurrencia](03.-Requisitos-no-Funcionales#37-nota-sobre-concurrencia--limitación-asumida)
 
----
-
-### Convenciones de identificadores
+**Identificadores**
 
 | Prefijo | Significado |
-|:--------|:------------|
+|---------|-------------|
 | `HU-XX` | Historia de usuario |
 | `OBJ-xx` | Objetivo |
 | `RT-xx` | Restricción |
