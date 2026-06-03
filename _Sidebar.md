@@ -2,6 +2,8 @@
 
 **[Home](Home)**
 
+---
+
 **[00. Introducción](00.-Introducci%C3%B3n)**
 - [0.1 Propósito](00.-Introducci%C3%B3n#01-propósito)
 - [0.2 Convenciones](00.-Introducci%C3%B3n#02-convenciones)
@@ -30,17 +32,17 @@
 - [3.2 Restricciones de negocio (RT)](03.-Requisitos-no-Funcionales#32-restricciones-de-negocio-rt)
 - [3.3 Restricciones de tecnología](03.-Requisitos-no-Funcionales#33-restricciones-de-tecnología)
 - [3.4 Requisitos significativos (RNF)](03.-Requisitos-no-Funcionales#34-requisitos-significativos-de-arquitectura-rnf)
-- [3.5 Atributos de calidad](03.-Requisitos-no-Funcionales#35-atributos-de-calidad-resumen-por-categoría)
+- [3.5 Atributos de calidad](03.-Requisitos-no-Funcionales#35-atributos-de-calidad--resumen-por-categoría)
 - [3.6 Escenarios de calidad (EC)](03.-Requisitos-no-Funcionales#36-escenarios-de-calidad-ec)
-- [3.7 Nota sobre concurrencia](03.-Requisitos-no-Funcionales#37-nota-sobre-concurrencia-limitación-asumida)
+- [3.7 Nota sobre concurrencia](03.-Requisitos-no-Funcionales#37-nota-sobre-concurrencia--limitación-asumida)
 
 ---
 
-### Convenciones
+### Convenciones de identificadores
 
 | Prefijo | Significado |
-|---------|-------------|
-| `HU-XX` | Historia de usuario (issue) |
+|:--------|:------------|
+| `HU-XX` | Historia de usuario |
 | `OBJ-xx` | Objetivo |
 | `RT-xx` | Restricción |
 | `RNF-xxx` | Requisito no funcional |
